@@ -38,15 +38,15 @@ def load_model():
     return processor, model
 
 
-st.title("🩸 تصنيف خلايا الدم - ViT على BloodMNIST")
-st.caption("مشروع تعليمي، مش أداة تشخيص طبي.")
+st.title("🩸 Classify_BloodCells - ViT على BloodMNIST")
+st.caption("Educational_project.")
 
-tab_pred, tab_metrics = st.tabs(["التنبؤ", "نتايج الموديل"])
+tab_pred, tab_metrics = st.tabs(["predection", "Testing_evaluation"])
 
 with tab_pred:
     processor, model = load_model()
     files = st.file_uploader(
-        "ارفع صورة أو أكتر من خلايا الدم",
+        "upload one image or more",
         type=["png", "jpg", "jpeg"],
         accept_multiple_files=True,
     )
