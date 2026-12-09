@@ -88,7 +88,7 @@ with tab_metrics:
         c2.metric("Test Macro-F1", f"{m['test']['f1_macro']:.2%}")
         c3.metric("Val Accuracy", f"{m['validation'].get('accuracy', 0):.2%}")
 
-        st.subheader("AUC لكل كلاس")
+        st.subheader("AUC for each cell type")
         st.table({k: [f"{v:.4f}"] for k, v in m["auc_per_class"].items()})
 
         st.subheader("Classification report")
